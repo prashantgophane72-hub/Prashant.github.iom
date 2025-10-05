@@ -1,0 +1,54 @@
+<html>
+
+	<head>
+		<title>Rock Paper Scissor App by Kamal Sir </title>
+		<style>
+			*{font-size: 40px; text-align:center; } 
+			body { background-color azure; }
+			.btn {width:20%; border-radius:30px;}
+		</style>
+	</head>
+	<body>
+		<h1> Rock Paper Scissor </h1>
+		<form onsubmit="winner()">
+			<input type="submit" name="rock"
+	value="rock "   class="btn"/>
+			<input type="submit" name="paper"
+	value="paper"   class="btn"/>
+			<input type="submit" name="scissors"
+
+		</form>
+			<h2 id="msg"></h2>
+			<script>
+			function winner()
+			{
+				event.preventDefault();
+				let msg = document.getElementById("msg");
+				let user = event.submitter.value;
+
+	let choices = ["rock", "paper", "scissors"];
+	let computer = choices [Math.floor(Math.random() * choices.length)):
+
+	if (user=="rock" && computer == "rock")
+		msg.innerHTML = user+"+computer its a tie ";
+	else if (user =="paper" && computer =="paper")
+		msg.innerHTML = user+""+computer + " its a tie "; 
+	else if (user ="scissors" && computer =="scissors")
+		msg.innerHTML = user+""+computer its a tie";
+	else if (user ="rock" && computer =="paper")
+		msg.innerHTML = user + " " + computer +" user wins"; 
+	else if (user =="scissors" && computer =="paper")
+		msg.innerHTML = user+""+computer+" user wins";
+	else if (user"rock" && computer=="scissors")
+		msg.innerHTML = user+""+computer+" user wins"; 
+	else if (user =="paper" && computer =="rock")
+		msg.innerHTML = user+""+computer+" computer wins"; 
+	else if (user "paper" && computer ="scissors")
+		 msg.innerHTML = user+""+computer+" computer wins";
+	else if (user =="scissors" && computer =="rock")
+		msg.innerHTML= user+""+computer+" computer wins":
+
+
+			</script>
+	</body>
+</html>
